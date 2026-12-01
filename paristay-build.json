@@ -1,0 +1,28 @@
+{
+  "app": "paristay",
+  "version": "1ddb615",
+  "date": "2026-12-01",
+  "minified": true,
+  "tool": "esbuild 0.28.2",
+  "relay": "https://api.paristay.xyz",
+  "feedback": true,
+  "site": "https://aarynyan-cell.github.io/Paristay/",
+  "moved": "https://paristay.xyz/",
+  "voices": "https://voices.paristay.xyz/supertonic-3-int8/",
+  "voicesZh": "https://voices.paristay.xyz/melo-zh_en-a0d5c6a/",
+  "previous": "eb936b2",
+  "top": [
+    ".nojekyll",
+    "404.html",
+    "LICENSES",
+    "app.4aa90a9e68.js",
+    "app.f6d626cb76.css",
+    "config.js",
+    "icons",
+    "index.html",
+    "manifest.webmanifest",
+    "robots.txt",
+    "vendor",
+    "vw.3f57b0f667.js"
+  ]
+}
