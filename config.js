@@ -1,0 +1,1 @@
+const PARISTAY_CONFIG = {"relay":"https://api.paristay.xyz","feedback":"aarynyan@gmail.com","ownKey":true,"build":"123b2a5","built":"2026-12-28","moved":"https://paristay.xyz/","voices":"https://voices.paristay.xyz/supertonic-3-int8/","voicesZh":"https://voices.paristay.xyz/melo-zh_en-a0d5c6a/"};
